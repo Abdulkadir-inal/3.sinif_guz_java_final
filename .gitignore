@@ -68,3 +68,4 @@ training_log.txt
 # Büyük veri dosyaları (ayrı private repo'da saklanıyor)
 *.npy
 *.csv
+python/proje/
